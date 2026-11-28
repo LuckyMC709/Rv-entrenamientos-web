@@ -22,3 +22,5 @@ Web del equipo de entrenamiento **RV Equipo de Montaña** (La Rioja capital, des
 Lo que todavía falta completar está marcado "a completar". En la web, el botón **"Ver qué falta"** (abajo a la derecha) lo resalta en amarillo.
 
 Más contexto del proyecto en [`docs/CONTEXTO.md`](docs/CONTEXTO.md).
+
+Última publicación: 28/11/2026.
