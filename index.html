@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RV Equipo de Montaña · Trail, running y montaña en La Rioja</title>
   <meta name="description" content="RV Equipo de Montaña: entrenamiento de trail running, running y montaña en La Rioja capital desde 2015. Coordinado por Raúl Vergara.">
-  <meta name="theme-color" content="#111111">
+  <meta name="theme-color" content="#0E0E0E">
   <meta property="og:title" content="RV Equipo de Montaña">
   <meta property="og:description" content="Trail, running y montaña en La Rioja desde 2015.">
   <meta property="og:image" content="img/logo-equipo-rojo.png">
   <link rel="icon" href="img/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,700;0,800;0,900;1,800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -43,49 +43,38 @@
 <!-- ============ HERO ============ -->
 <section class="hero" id="hero">
   <div class="hero__photo" aria-hidden="true"><img src="img/hero-cresta.webp" alt="" fetchpriority="high"></div>
-  <svg class="hero__mountains" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <path class="m m1" data-depth="0.08" d="M0 520 L140 400 L230 450 L380 280 L470 360 L600 220 L720 330 L840 250 L980 380 L1100 260 L1240 340 L1380 230 L1500 320 L1600 280 L1600 700 L0 700Z"/>
-    <path class="m m2" data-depth="0.18" d="M0 600 L180 470 L300 540 L460 400 L560 470 L700 360 L860 500 L1000 410 L1120 480 L1300 380 L1440 470 L1600 420 L1600 700 L0 700Z"/>
-    <path class="m m3" data-depth="0.3" d="M0 700 L0 640 L220 560 L380 620 L560 520 L720 600 L900 540 L1080 620 L1260 550 L1420 610 L1600 560 L1600 700Z"/>
-    <path class="trail" id="heroTrail" d="M120 690 C 260 640, 300 600, 420 600 S 600 560, 700 520 S 820 470, 900 470 S 1040 420, 1110 360 S 1220 300, 1300 300"/>
-  </svg>
-  <div class="hero__big" aria-hidden="true"><img src="img/rv-blanco.png" alt=""></div>
 
   <div class="hero__content container">
-    <p class="eyebrow reveal">La Rioja capital · Desde 2015</p>
+    <img src="img/logo-equipo-blanco.png" alt="" class="hero__logo reveal">
+    <p class="eyebrow reveal">La Rioja · Argentina · Desde 2015</p>
     <h1 class="hero__title">
       <span class="line"><span class="word">Equipo</span></span>
-      <span class="line"><span class="word">de montaña</span></span>
+      <span class="line"><span class="word"><em class="ser">de</em> Montaña</span></span>
     </h1>
-    <p class="hero__lead reveal">Entrenamos para subir más alto, correr más lejos y disfrutar de los cerros riojanos <b>en grupo</b>.</p>
+    <p class="hero__lead reveal">Entrenamiento integral de running, fuerza y resistencia. Para subir más alto, correr más lejos y hacerlo <em class="ser">en equipo</em>.</p>
     <div class="hero__cta reveal">
-      <a href="#sumate" class="btn btn--white">Quiero sumarme</a>
-      <a href="#calendario" class="btn btn--ghost">Ver calendario</a>
+      <a href="#sumate" class="btn btn--gold">Quiero sumarme</a>
+      <a href="#semana" class="btn btn--line">Ver horarios</a>
     </div>
   </div>
 
+  <div class="container hero__ridgewrap"><svg class="hero__mountains" viewBox="0 0 1600 120" preserveAspectRatio="none" aria-hidden="true">
+    <path class="trail" id="heroTrail" d="M0 118 L120 92 L190 104 L300 60 L370 80 L470 30 L560 70 L640 52 L760 96 L860 66 L960 84 L1080 8 L1170 54 L1260 40 L1380 90 L1480 70 L1600 118"/>
+  </svg></div>
   <ul class="hero__stats container" aria-label="El equipo en números">
-    <li class="reveal"><b data-count-years>10</b><span>años en la montaña</span></li>
-    <li class="reveal"><b>Todos</b><span>los niveles y edades</span></li>
+    <li class="reveal"><b data-count-years>10</b><span>años entrenando en La Rioja</span></li>
     <li class="reveal"><b data-count="12">12</b><span>entrenamientos por semana</span></li>
     <li class="reveal"><b data-count="2">2</b><span>lugares en la ciudad</span></li>
+    <li class="reveal"><b>3</b><span>niveles, todas las edades</span></li>
   </ul>
 </section>
-
-<!-- ============ TICKER ============ -->
-<div class="ticker" aria-hidden="true">
-  <div class="ticker__track">
-    <span>Trail running</span><span>Montaña</span><span>Running</span><span>Trekking</span><span>Desde 2015</span><span>La Rioja</span>
-    <span>Trail running</span><span>Montaña</span><span>Running</span><span>Trekking</span><span>Desde 2015</span><span>La Rioja</span>
-  </div>
-</div>
 
 <!-- ============ EL EQUIPO ============ -->
 <section class="about section" id="equipo">
   <div class="container about__grid">
     <div class="about__text">
-      <p class="eyebrow eyebrow--red reveal">El equipo</p>
-      <h2 class="h2 reveal">Nacimos en los cerros de La Rioja</h2>
+      <p class="eyebrow reveal">El equipo</p>
+      <h2 class="h2 reveal">Nacimos en los cerros <em class="ser">de La Rioja</em></h2>
       <p class="reveal">RV Equipo de Montaña arrancó en <b>2015</b> en La Rioja capital, de la mano de <b>Raúl Vergara</b>. Desde entonces entrenamos juntos, salimos a la montaña y viajamos a correr a donde haya un cerro que valga la pena.</p>
       <p class="reveal">Raúl también preside la <b>Fundación Equipo de Montaña</b>, una organización aparte que fomenta el deporte y la vida en la naturaleza, y que organiza el <a href="#calendario">Talampaya Trail Run</a>. Ahí vamos a estar, corriendo en casa.</p>
       <p class="tbc-note reveal">Falta: cómo empezó el equipo y por qué Raúl lo creó, en sus palabras.</p>
@@ -131,8 +120,8 @@
 <section class="disc section" id="disciplinas">
   <div class="container">
     <div class="section-head">
-      <p class="eyebrow eyebrow--red reveal">Disciplinas</p>
-      <h2 class="h2 reveal">Todo lo que se hace al aire libre</h2>
+      <p class="eyebrow reveal">Disciplinas</p>
+      <h2 class="h2 reveal">Todo lo que se hace <em class="ser">al aire libre</em></h2>
       <p class="section-sub reveal">El corazón es el trail, pero la montaña se vive de muchas formas. Pasá el mouse o tocá cada una.</p>
     </div>
     <ol class="disc__list" id="discList">
@@ -154,7 +143,7 @@
   <div class="container">
     <div class="section-head section-head--light">
       <p class="eyebrow reveal">Qué ofrecemos</p>
-      <h2 class="h2 reveal">Entrenamiento integral</h2>
+      <h2 class="h2 reveal">Entrenamiento <em class="ser">integral</em></h2>
       <p class="section-sub reveal">A través del running y el desarrollo de la fuerza y la resistencia con trabajos de sobrecarga. Para el público en general y para deportistas que preparan sus carreras.</p>
     </div>
     <div class="offer__grid">
@@ -186,8 +175,8 @@
 <section class="levels section" id="niveles">
   <div class="container levels__grid">
     <div>
-      <p class="eyebrow eyebrow--red reveal">Para quién</p>
-      <h2 class="h2 reveal">¿Desde dónde arrancás?</h2>
+      <p class="eyebrow reveal">Para quién</p>
+      <h2 class="h2 reveal">¿Desde dónde <em class="ser">arrancás?</em></h2>
       <p class="section-sub reveal">Principiantes, intermedios y avanzados, de todas las edades. Elegí tu punto de partida.</p>
       <div class="levels__tabs" role="tablist" id="levelTabs"></div>
     </div>
@@ -206,8 +195,8 @@
 <section class="week section section--grey" id="semana">
   <div class="container">
     <div class="section-head">
-      <p class="eyebrow eyebrow--red reveal"><span>Días y horarios · <span id="season">Primavera y verano</span></span></p>
-      <h2 class="h2 reveal">La semana del equipo</h2>
+      <p class="eyebrow reveal"><span>Días y horarios · <span id="season">Primavera y verano</span></span></p>
+      <h2 class="h2 reveal">La semana <em class="ser">del equipo</em></h2>
       <p class="section-sub reveal">Dos lugares en La Rioja capital. Elegí el que te quede mejor.</p>
     </div>
     <div class="week__filter reveal" role="group" aria-label="Filtrar por lugar" id="weekFilter">
@@ -224,8 +213,8 @@
 <section class="prices section" id="precios">
   <div class="container">
     <div class="section-head">
-      <p class="eyebrow eyebrow--red reveal">Planes</p>
-      <h2 class="h2 reveal">Elegí cómo entrenar</h2>
+      <p class="eyebrow reveal">Planes</p>
+      <h2 class="h2 reveal">Elegí cómo <em class="ser">entrenar</em></h2>
     </div>
     <div class="prices__grid">
       <article class="price reveal">
@@ -254,7 +243,7 @@
   <div class="container">
     <div class="section-head section-head--light">
       <p class="eyebrow reveal">Calendario</p>
-      <h2 class="h2 reveal">Próximas salidas y carreras</h2>
+      <h2 class="h2 reveal">Próximas salidas <em class="ser">y carreras</em></h2>
     </div>
     <div class="cal__feature reveal" id="calFeature"></div>
     <ol class="cal__list" id="calList"></ol>
@@ -262,11 +251,11 @@
 </section>
 
 <!-- ============ GALERÍA ============ -->
-<section class="gallery section section--dark" id="galeria">
+<section class="gallery section" id="galeria">
   <div class="container">
-    <div class="section-head section-head--light">
+    <div class="section-head">
       <p class="eyebrow reveal">Así entrenamos</p>
-      <h2 class="h2 reveal">La vida en el equipo</h2>
+      <h2 class="h2 reveal">La vida <em class="ser">en el equipo</em></h2>
       <p class="section-sub reveal">Fuerza al aire libre, cerros, carreras y mucho grupo. Más en <a href="https://www.instagram.com/rvequipodemontana/" target="_blank" rel="noopener">@rvequipodemontana</a>.</p>
     </div>
     <div class="gal">
@@ -284,8 +273,8 @@
 <section class="community section" id="comunidad">
   <div class="container">
     <div class="section-head">
-      <p class="eyebrow eyebrow--red reveal">Comunidad</p>
-      <h2 class="h2 reveal">Lo que dicen los que suben</h2>
+      <p class="eyebrow reveal">Comunidad</p>
+      <h2 class="h2 reveal">Lo que dicen <em class="ser">los que suben</em></h2>
     </div>
     <div class="quotes" id="quotes">
       <div class="quotes__track" id="quotesTrack"></div>
@@ -312,12 +301,12 @@
   <img src="img/runner.png" alt="" class="join__runner" aria-hidden="true">
   <div class="container join__grid">
     <div class="join__head">
-      <p class="eyebrow eyebrow--white reveal">Sumate</p>
-      <h2 class="h2 reveal">La primera salida es la más difícil. Después no parás.</h2>
+      <p class="eyebrow reveal">Sumate</p>
+      <h2 class="h2 reveal">La primera salida es la más difícil. <em class="ser">Después no parás.</em></h2>
       <p class="reveal">Contanos un poco de vos y te escribimos para tu primer entrenamiento.</p>
       <div class="join__links reveal">
-        <a class="btn btn--white" href="https://www.instagram.com/rvequipodemontana/" target="_blank" rel="noopener">Instagram</a>
-        <a class="btn btn--ghost" id="waLink" href="#sumate">WhatsApp</a>
+        <a class="btn btn--gold" href="https://www.instagram.com/rvequipodemontana/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn btn--line" id="waLink" href="#sumate">WhatsApp</a>
       </div>
     </div>
 
@@ -329,7 +318,7 @@
         <div class="chips" id="levelChips"></div>
       </fieldset>
       <label>¿Tenés alguna carrera en mente?<input name="objetivo" placeholder="Ej: los 21K de Talampaya"></label>
-      <button class="btn btn--black" type="submit">Enviar por WhatsApp</button>
+      <button class="btn btn--dark" type="submit">Enviar por WhatsApp</button>
       <p class="form__msg" id="formMsg" role="status"></p>
     </form>
   </div>

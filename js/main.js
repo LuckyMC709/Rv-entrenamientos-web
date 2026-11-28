@@ -52,8 +52,7 @@
   const nav = $("#nav"), ridge = $("#ridgePath"), trail = $("#heroTrail"), hero = $("#hero");
   const mts = $$(".hero__mountains .m");
   const rLen = ridge.getTotalLength(); ridge.style.setProperty("--len", rLen);
-  const tLen = trail.getTotalLength(); trail.style.strokeDasharray = `8 10`;
-  const mask = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  const tLen = trail.getTotalLength(); trail.style.setProperty("--tl", tLen);
   let ticking = false;
   function onScroll() {
     ticking = false;
@@ -61,19 +60,13 @@
     nav.classList.toggle("is-solid", y > innerHeight * .75);
     ridge.style.setProperty("--off", rLen * (1 - y / max));
     if (!reduce && y < hero.offsetHeight) {
-      mts.forEach(m => m.style.transform = `translateY(${y * m.dataset.depth}px)`);
-      trail.style.opacity = Math.max(0, .9 - y / 500);
+      $(".hero__photo img").style.transform = `translateY(${y * .25}px) scale(1.04)`;
     }
   }
   addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
   addEventListener("resize", onScroll);
   onScroll();
 
-  // el sendero del hero se "camina" solo
-  if (!reduce) {
-    let off = 0;
-    (function walk() { off -= .6; trail.style.strokeDashoffset = off; requestAnimationFrame(walk); })();
-  }
 
   /* ---------- disciplinas (táctil: tocar para abrir) ---------- */
   $$("#discList li").forEach(li => li.addEventListener("click", () => {

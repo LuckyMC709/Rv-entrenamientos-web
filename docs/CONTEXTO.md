@@ -23,7 +23,7 @@
   - Parque de la Ciudad: lunes, martes, miércoles y jueves a las 20:00; lunes y miércoles a las 21:15.
   - Sábados: fondos.
 - **Contacto**: WhatsApp de Raúl +54 9 3804 59-2633 · equipo.rv.trailruning@gmail.com · Instagram @rvequipodemontana y @rventrenamientos.
-- **Colores**: los de los logos (rojo, gris, negro y blanco). Tipografía Barlow Condensed, parecida a la Arial Narrow Bold del logo.
+- **Colores autorizados**: negro, blanco, rojo (el del logo, usado con medida) y un dorado mate tipo empresarial (#B09A6B). Estilo elegante, de equipo. Tipografías: Barlow Condensed (parecida a la Arial Narrow Bold del logo), Cormorant Garamond itálica para acentos y Barlow para el texto.
 
 ## Falta que mande Raúl
 
@@ -36,7 +36,7 @@
 
 ## Estructura de la web
 
-1. Inicio con montañas en capas y foto de fondo
+1. Inicio con foto del equipo en blanco y negro y una línea de cumbres dorada
 2. El equipo y Raúl
 3. Las dos marcas (Equipo y RV entrenamientos)
 4. Disciplinas
